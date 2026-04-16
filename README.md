@@ -31,7 +31,7 @@ This project is an SoC that contains a 5-stage pipelined RISC-V CPU, AXI4-Lite m
 - 5-stage pipeline: IF / ID / EX / MEM / WB
 - Full RV32I ISA: all integer instructions including shifts, comparisons, and upper-immediate ops (LUI, AUIPC)
 - Handles data hazards via full forwarding (EX→EX and MEM→EX paths)
-- Handles load-use hazards with by stalling the pipeline for one cycle
+- Handles load-use hazards by stalling the pipeline for one cycle
 - Flushes the pipeline on taken branches
 
 **Memory subsystem**
